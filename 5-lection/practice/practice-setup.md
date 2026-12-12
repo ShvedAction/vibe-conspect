@@ -2,8 +2,6 @@
 
 Инструкция, как запустить OpenCode и подключить модель. Оболочку и провайдера выбираете сами: **Ollama** или **ключ внешнего API** (ниже — DeepSeek как пример), интерфейс — **CLI**, **Desktop** или **VS Code** с расширением.
 
-Перед [`practice-course-mentor.md`](./practice-course-mentor.md) или [`practice-quest-master.md`](./practice-quest-master.md) OpenCode должен отвечать и уметь править файлы в проекте.
-
 ---
 
 ## 1. Установка OpenCode
