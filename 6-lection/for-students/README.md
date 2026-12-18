@@ -1,6 +1,12 @@
 # Пара 6 · материалы для студентов
 
-Раздача к паре 6. Конспект по протоколу — [`lecture-notes.md`](./lecture-notes.md) (**только MCP**). Ниже — практики; они **независимы**, но удобный порядок такой:
+Раздача к паре 6. Конспекты (по темам отдельно):
+
+- [`lecture-notes.md`](./lecture-notes.md) — MCP  
+- [`lecture-notes-image-gen.md`](./lecture-notes-image-gen.md) — генерация картинки из текста  
+- [`lecture-notes-vlm.md`](./lecture-notes-vlm.md) — как модель видит картинку (VLM)
+
+Ниже — практики; они **независимы**, но удобный порядок такой:
 
 1. [`practice-mcp-observe.md`](./practice-mcp-observe.md) — учебный MCP + HTML-host: смотрите Network и консоль сервера.  
 2. [`practice-mcp-blender-opencode.md`](./practice-mcp-blender-opencode.md) — Blender MCP в OpenCode.  
@@ -14,7 +20,9 @@
 | `mcp-lab-http/` | Учебный MCP-сервер на Node (`server.mjs`) |
 | `mcp-html-agent/` | Готовый HTML-host: MCP по HTTP + Ollama |
 | `assets/agent-avatar.png` | Пример референса персонажа для практики аватара |
-| `lecture-notes.md` | Конспект MCP (host, транспорт, initialize / list / call) |
+| `lecture-notes.md` | Конспект MCP |
+| `lecture-notes-image-gen.md` | Конспект text-to-image |
+| `lecture-notes-vlm.md` | Конспект VLM |
 | `practice-*.md` | Практики |
 
 ## Что уже должно быть у вас
