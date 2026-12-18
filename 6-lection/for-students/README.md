@@ -29,7 +29,7 @@
 
 - Проект **`my-agent`** с пары 5 (agent loop в браузере + OpenCode).  
 - **OpenCode**, **Ollama**, модель с **tool calling** (класс Qwen3 / аналог — не микро-модель без tools).  
-- Для Blender-практик: **Blender** с GUI, MCP-аддон в состоянии connected, `uvx` в PATH (как в заметках преподавателя к установке).  
+- Для Blender-практик: **Blender** с GUI, MCP-аддон в состоянии connected, `uvx` в PATH.  
 - CORS Ollama: `OLLAMA_ORIGINS` — как в паре 5 (статика / `file://`).
 
 Код агента в `mcp-html-agent` **уже готов** — в первой практике его не генерируете, а наблюдаете.
