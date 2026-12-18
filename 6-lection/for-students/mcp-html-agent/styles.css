@@ -1,0 +1,41 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 52rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  line-height: 1.45;
+}
+
+.hint {
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+
+.status {
+  font-size: 0.9rem;
+  color: #066;
+}
+
+#log {
+  background: #111;
+  color: #d8ffd8;
+  padding: 1rem;
+  min-height: 16rem;
+  max-height: 28rem;
+  overflow: auto;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+button {
+  cursor: pointer;
+}
