@@ -1,5 +1,14 @@
 # Методические материалы
 
+## Конспекты
+
+1. Вводная лекция. [`Конспект`](./1-lection/for-students/lecture-notes.md)
+2. Неявная логика и «схемы» сетей. [`Конспект`](./2-lection/for-students/lecture-notes.md)
+3. Анатомия LLM. [`Конспект и практика`](./3-lection/for-students/README.md)
+4. Намерения и агентский цикл. [`Конспект и практика`](./4-lection/for-students/README.md)
+5. Харнес OpenCode. [`Конспект и практика`](./5-lection/for-students/README.md)
+6. MCP. Генерация картинки из текста. Как модель видит картинку (VLM).[`Конспект и практика`](./6-lection/for-students/README.md)
+
 # Зачёт
 
 ## Допуск
